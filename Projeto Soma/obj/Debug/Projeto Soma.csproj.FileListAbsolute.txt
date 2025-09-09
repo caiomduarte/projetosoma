@@ -1,0 +1,7 @@
+D:\home\caio_32493\Documents\Projeto Soma\bin\Debug\Projeto Soma.exe.config
+D:\home\caio_32493\Documents\Projeto Soma\bin\Debug\Projeto Soma.exe
+D:\home\caio_32493\Documents\Projeto Soma\bin\Debug\Projeto Soma.pdb
+D:\home\caio_32493\Documents\Projeto Soma\obj\Debug\Projeto Soma.csproj.AssemblyReference.cache
+D:\home\caio_32493\Documents\Projeto Soma\obj\Debug\Projeto Soma.csproj.CoreCompileInputs.cache
+D:\home\caio_32493\Documents\Projeto Soma\obj\Debug\Projeto Soma.exe
+D:\home\caio_32493\Documents\Projeto Soma\obj\Debug\Projeto Soma.pdb
